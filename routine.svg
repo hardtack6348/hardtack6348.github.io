@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 310">
+<rect width="600" height="310" fill="#d4ed83"/>
+<g fill="none" stroke="#f9ffdc" stroke-width="3"><circle cx="306" cy="155" r="137"/><circle cx="306" cy="155" r="165"/><circle cx="306" cy="155" r="194"/></g>
+<ellipse cx="300" cy="262" rx="179" ry="12" fill="#9cbd51"/>
+<g transform="rotate(-28 280 155)" stroke="#153b2d" stroke-width="5">
+<rect x="99" y="139" width="360" height="32" rx="9" fill="#fcf9df"/>
+<g id="end" fill="#153b2d"><rect x="126" y="96" width="35" height="118" rx="13"/><rect x="162" y="76" width="56" height="158" rx="17"/><path d="M177 92v126M139 111v88" stroke="#65965e" stroke-linecap="round"/></g>
+<use href="#end" transform="translate(558) scale(-1 1)"/></g>
+<g transform="rotate(12 400 215)"><path fill="#fa5632" d="M394 168C302 140 310 268 395 268S491 145 394 168"/>
+<path d="M346 207q3-14 15-18" stroke="#ffb997" stroke-width="9" stroke-linecap="round" fill="none"/>
+<path fill="#153b2d" d="M397 166q-5-26 16-39l6 8q-17 9-14 30l35-11-23 19 19 12-35-6-22 15 8-18-35-6 30-5-12-17Z"/></g>
+<path id="star" d="M102 40q0 29 28 29-28 0-28 29 0-29-28-29 28 0 28-29" fill="#fff"/><use href="#star" transform="translate(448 42) scale(.66)"/>
+</svg>
